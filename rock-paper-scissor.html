@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+    <link rel="stylesheet" href="styles/rock-paper-scissors.css">
+  </head>
+  <body>
+    <p class="title">Rock Paper Scissors</p>
+    <button class="all-button">
+      <img class="rock-image" src="images/rock-emoji.png">
+    </button>
+
+    <button class="all-button">
+      <img class="rock-image" src="images/paper-emoji.png">
+    </button>
+
+    <button class="all-button js-all-button" onclick="
+      playGame('scissors');
+    ">
+      <img class="rock-image" src="images/scissors-emoji.png">
+    </button>
+    <p class="display-text">Wins: 0</p>
+    <p class="display-text">losses: 0</p>
+    <p>Ties: 0</p>
+    <script src="scripts/rock-paper-scissors.js">
+
+    </script>
+  </body>
+</html>

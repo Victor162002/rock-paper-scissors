@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <body>
+
+      <button class="button" onclick="
+        playGame('heads')
+        
+        ">Heads</button>
+
+      <button class="button" onclick="
+        playGame('tails')
+      ">Tails</button>
+
+      <p class="js-score-display text"></p>
+      <p class="js-lose-win-display text"></p>
+      <p class="js-player-display text"></p>
+
+
+      <button class="js-reset-button button" onclick="
+        resetScore();
+      
+      ">Reset</button>
+
+
+<input placeholder="Name" class="js-search-box searcch-button"
+      onkeydown="
+        if (event.key === 'Enter') {
+          searchButton();
+
+        }
+      "
+
+>
+
+<button class="search-button js-search-button" onclick="
+    searchButton();
+
+">Search</button>
+<p class="display-text"></p>
+
+      
+
+
+      
+      <script src="scripts/head-and-coin.js">
+         
+            
+       
+      </script>
+    </body>
+  </head>
+</html>

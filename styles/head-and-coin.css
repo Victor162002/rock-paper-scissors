@@ -1,0 +1,18 @@
+body{
+  background-color: red;
+  font-family: Arial;
+}
+
+.button{
+  background-color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 10px;
+  margin-right: 10px;
+  
+
+}
+.text{
+  font-size: 15px;
+  color: white;
+}
